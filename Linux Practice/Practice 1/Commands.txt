@@ -1,0 +1,23 @@
+# Navigate to home/user
+cd /home/ubuntu
+
+# Have created all the directories first by following commands
+mkdir -p home
+mkdir -p dir1
+mkdir -p dir2/dir1/dir2/dir10
+mkdir -p dir3
+mkdir -p dir4/dir11
+mkdir -p dir5/dir12
+mkdir -p dir6/dir13
+mkdir -p dir7/dir10
+mkdir -p dir8/dir9
+mkdir -p opt/dir14/dir10
+
+# Then have created the required files by following commands
+touch f1 f2
+touch dir1/f1
+touch dir2/dir1/dir2/f3
+touch dir5/dir12/f5
+touch dir5/dir12/f4
+touch dir7/f3
+touch opt/dir14/f3
